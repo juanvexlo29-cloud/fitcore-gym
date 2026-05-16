@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  /* Paleta de colores Fitcore Gym */
+  --color-background: #080808;      /* Fondo oscuro premium */
+  --color-surface: #121212;         /* Tarjetas y contenedores con glassmorphism */
+  --color-brand-neon: #CCFF00;      /* Verde/Amarillo neón característico */
+  --color-text-primary: #FFFFFF;    /* Texto principal */
+  --color-text-secondary: #8E8E93;  /* Texto secundario atenuado */
+}
+
+html, body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: 'Inter', sans-serif; /* O la tipografía de tu preferencia */
+}
